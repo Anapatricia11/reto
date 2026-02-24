@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("imagen.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+
+.titulo {
+  color: rgb(80, 153, 205);
+  font-size: 60px;
+  margin-top: 30px;
+}
+
+.descripcion {
+  font-size: 20px;
+  margin: 20px;
+}
+
+.info-general {
+  background-color: rgba(44, 83, 112, 0.8);
+  padding: 15px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+table, th, td {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.contacto {
+  font-size: 20px;
+  color: green;
+  background-color: black;
+  display: inline-block;
+  padding: 10px;
+}
+.servicios {
+  text-align: left;
+  margin-left: 30px;
+}
+
+img {
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+.mi-link {
+  color: rgb(223, 95, 223);
+}
